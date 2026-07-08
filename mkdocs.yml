@@ -1,0 +1,82 @@
+site_name: GitHub for Life Science Teams
+site_description: Beginner-to-intermediate GitHub and Copilot training for life scientists and bioinformaticians.
+site_url: https://giorgiamori.github.io/github-training/
+repo_url: https://github.com/GiorgiaMori/github-training
+repo_name: GiorgiaMori/github-training
+copyright: Copyright 2026
+
+theme:
+  name: material
+  custom_dir: overrides
+  language: en
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.tracking
+    - navigation.footer
+    - toc.follow
+    - content.code.copy
+    - search.highlight
+    - search.suggest
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: lime
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: lime
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+
+extra_css:
+  - assets/stylesheets/extra.css
+
+extra_javascript:
+  - assets/javascripts/progress.js
+
+nav:
+  - Home: index.md
+  - Start Here: start-here/index.md
+  - Modules:
+      - Module 1: modules/module-01-git-github-foundations/index.md
+      - Module 2: modules/module-02-repositories-and-readme/index.md
+      - Module 3: modules/module-03-branching-commits-prs/index.md
+      - Module 4: modules/module-04-merge-conflicts/index.md
+      - Module 5: modules/module-05-issues-projects/index.md
+      - Module 6: modules/module-06-copilot-for-bioinformatics/index.md
+      - Module 7: modules/module-07-reproducibility-open-science/index.md
+      - Module Authoring Template: modules/module-template.md
+  - Practice Labs: practice-labs/index.md
+  - Copilot Playbook: copilot-playbook/index.md
+  - Instructor Resources:
+      - Overview: instructor-resources/index.md
+      - Slide Outline Template: instructor-resources/slide-outline-template.md
+      - Assignment Rubric: instructor-resources/assignment-rubric.md
+      - Common Learner Blockers: instructor-resources/common-learner-blockers.md
+      - PR Checklist: instructor-resources/downloads/pr-checklist.md
+      - Reproducibility Issue Template: instructor-resources/downloads/reproducibility-issue-template.md
+  - Glossary: glossary/index.md
+  - FAQ: faq/index.md
+  - About: about/index.md
