@@ -21,6 +21,7 @@ Next you will learn: How to structure a repository and write a strong README for
 - GitHub hosts repositories and collaboration workflows.
 - Commits should be small, descriptive, and purposeful.
 - Version control improves traceability for scientific decisions.
+- In the transcript, the GitHub 101 and 102 sessions framed the main branch as the deploy branch and branches as copies used to isolate change.
 
 ## Step-by-Step Workflow
 
@@ -30,6 +31,8 @@ Next you will learn: How to structure a repository and write a strong README for
 4. Add a file named `notes.md` describing one planned analysis step.
 5. Commit with message: "Add initial analysis notes".
 6. Push changes to the default branch.
+
+This mirrors the transcript framing: main stays stable, new branches branch off for work, and changes flow back once they are ready.
 
 ## Instructor Notes / Context
 

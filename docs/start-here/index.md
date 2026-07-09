@@ -8,6 +8,7 @@ Welcome to a practical GitHub learning path built for research teams.
 2. Complete each practice activity and quick assessment.
 3. Use Practice Labs to run full workflows end-to-end.
 4. Use the Copilot Playbook when writing scripts or docs.
+5. Treat the workshop transcripts as supporting context for the examples, especially the profile README, merge conflict, and issues/projects activities.
 
 ## Prerequisites
 
@@ -32,6 +33,8 @@ Welcome to a practical GitHub learning path built for research teams.
 - Fast track: 1-2 days (workshop mode)
 - Standard: 2-3 weeks (self-paced)
 - Teaching mode: one module per class session
+
+The original sessions repeatedly emphasized learning by doing, so the labs are designed to mirror that style.
 
 ## First step
 

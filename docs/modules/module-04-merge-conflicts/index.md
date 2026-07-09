@@ -21,6 +21,7 @@ Next you will learn: How to coordinate teamwork with Issues, labels, milestones,
 - Conflict markers show competing change blocks.
 - Resolution should preserve correctness, not just remove markers.
 - Frequent sync with main reduces conflict size.
+- The transcript described a merge conflict as two branches changing the same line in the same file, which is the simplest mental model for learners.
 
 ## Step-by-Step Workflow
 
@@ -30,6 +31,8 @@ Next you will learn: How to coordinate teamwork with Issues, labels, milestones,
 4. Remove conflict markers and run quick validation checks.
 5. Commit with message: "Resolve README merge conflict".
 6. Push and confirm PR status is clean.
+
+This maps closely to the workshop explanation: main is stable, branches diverge, and the merge conflict appears when both branches touch the same text.
 
 ## Instructor Notes / Context
 

@@ -21,6 +21,7 @@ Next you will learn: Branching, meaningful commits, and pull request workflows.
 - README is a project contract for users and contributors.
 - Documentation should state assumptions, dependencies, and run steps.
 - Large or sensitive data should not be committed to Git directly.
+- The transcript explicitly called out the profile README and repository organization as examples of learning by doing.
 
 ## Step-by-Step Workflow
 
@@ -29,6 +30,8 @@ Next you will learn: Branching, meaningful commits, and pull request workflows.
 3. Add a lightweight `data/README.md` describing where raw data is stored.
 4. Commit with message: "Add repository scaffold and README".
 5. Push and verify rendered README on GitHub.
+
+For a life science project, this could be a repository for a differential expression analysis or a FASTQ processing pipeline.
 
 ## Instructor Notes / Context
 

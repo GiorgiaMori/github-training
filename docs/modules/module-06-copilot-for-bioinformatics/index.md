@@ -22,6 +22,7 @@ Next you will learn: How to combine workflow habits with reproducibility and ope
 - Prompt quality strongly affects output quality.
 - Validation and testing are mandatory for generated code.
 - Data privacy constraints must guide prompt content.
+- The day 2 transcript framed Copilot alongside broader AI upskilling, introductory Copilot use, and the need to know when to lean on AI and when not to.
 
 ## Step-by-Step Workflow
 
@@ -31,6 +32,8 @@ Next you will learn: How to combine workflow habits with reproducibility and ope
 4. Request an explanation of each regex and assumption.
 5. Validate on sample files and compare with known expected results.
 6. Document what was accepted, edited, or rejected.
+
+That matches the workshop tone: treat Copilot as a helper for drafting and explanation, then verify the result yourself.
 
 ## Instructor Notes / Context
 

@@ -1,0 +1,1043 @@
+GitHub Educator Summit Day 1: Welcome and GitHub 101
+
+Opening remarks, summit framing, and agenda overview.
+
+Okay. Okay. Okay. How about now? How about now? I think we're Okay. Okay. Okay. test there.
+There we go. Now we're working. I think we're in business. Okay, PJ, can you help? Oh, he's
+saying yay. Okay, good. Um, awesome. So, we're going to get started. And by getting started,
+I would like to welcome everyone to our inaugural educator summit from GitHub education. My
+name is Morgan and I am the partnerships lead and head organizer of this lovely event. We
+have PJ and we have EVE with us as well. PJ is going to be the star of the day largely. He's
+going to be leading our GitHub 101 and 102 sessions today. So get excited for that. PJ is an
+excellent teacher. Um, and what we wanted to do is get started with a couple of like
+housekeeping stuff, just like a brief overview of the agenda and to level set sort of like
+why we're here today and and what we would like to accomplish for the day. So, let me get
+just really quickly get my presentation up and running. I will start sharing and you guys
+will see what I am doing. Okay, that is everyone seeing my presentation. Give me a heart or
+a thumbs up. Yes. Okay. Um, a brief overview. So, GitHub education um is Oh, what? I have a
+hand up. Sorry. Hold on just a second. Let me see. Can people see thumbs up? Oh, those
+thumbs up. Okay, good. Sorry, I thought I saw a hands up. I thought it was a Oh, no, we
+can't see anyone. Um, so GitHub education helps anyone who wants to learn to code and we do
+so by providing the right developer tools and resources to learn, build, and grow. Um, so we
+provide products and services to over 5 million students um over 200,000 verified educ
+educators, which uh hoping that you are one as well, and to over 2,000 institutions around
+the world. Um we're really excited to have this event. Um and part of that is so that we can
+better support the overall education ecosystem. So this is a brief overview of what we do
+for each of those uh kind of like audiences that we serve. Um for students, we do all kinds
+of things. We have events. We uh you know provide verification for students so they can get
+free access to a lot of tools through the student developer pack. Um we also um have uh
+opportunities like the campus experts program uh hackathons with a lot of our lovely
+partners like major league hacking and hack club. Um for teachers we provide uh free access
+to GitHub teams um and bunch of other things that you can get through your teacher
+verification including copilot pro teacher toolbox resources and a lot of other things
+including events like these. Um, and then we have our campus program that provides free
+institutionwide resources to schools around the world. So, this is a really brief overview
+of the types of things that GitHub education does and who we serve and how we we do that,
+but we do a lot more of course. Why now? Um so we got a lot of feedback from our educators
+um that we see at conferences and events around the world and for the past few years um that
+was we're asking kind of like how we can address this educator challenge which is that
+teachers are expected to learn and to teach all of these things right basic computing
+software development and now a lot of AI right AI everywhere and these are escalating
+expectations we wanted to do our part to try to support and to try to address some of those
+challenges to try to help and this is just again the first of this type of event but the
+first of many we're hoping um that we can uh you know show up for our educators and our
+community. Uh so what I'm going to do is briefly go over the agenda for the next few days.
+Um the educator summit is today, tomorrow and Friday. Um just as a note we are also
+recording these sessions and we'll edit them down so that these will be available to folks
+who are joining asynchronously. So, hello to all y'all as well who are not able to join
+live. Um, but I'm going to go over our agenda for today, tomorrow, and Friday so you can get
+a sense of what we're going to be presenting and what we're like the types of fun stuff
+you're going to be doing over the next few days. Um, so this is today day one agenda. Um, we
+have a welcome. We're going to do an intro to get GitHub. That is what PJ is going to do.
+Uh, we'll go on a brief break. Virtual room will open after lunch break. Um, get PJ will
+come back. um and he will do a GitHub 102. So, GitHub 101 and 102, they're really great as
+level setting exercises and workshops and they will tell you all about version control, but
+also how to use GitHub issues in ways that will help with your project management skills or
+um how you can kind of like power up your your PR skills and things like that. Um so, PJ's
+great at all this. He's been doing this workshop for years and it's awesome and he evolves
+it over time. um it's going to be really really relevant and even if you know GitHub there's
+going to be some fun skills I think you're going to pick up from these 101 102 sessions
+after the break um after GitHub 102 we will hear from Ari Levvini um who is from our GitHub
+learn team and he's going to go into some custom skill exercises that you can use to create
+custom workshops and custom just these exercises that you can give either to yourself to
+learn or to give to your classroom. Um, and there's going to be lots of different ways to to
+make those skills. And then the end of the day, we will have applier learning open hours and
+breakout room sessions where you can ask PJ more questions if you would like. Um, you can
+ask GitHub staff members if you have questions about your verification, if you have
+questions about the campus program or about campus experts. A bunch of folks will be there
+and be available. I'll have to find breakout rooms for everyone. So, you can pop into those
+later on in the day. um keep working, keep workshopping on what you've learned throughout
+the day and and um kind of like get resources and questions answers, things like that. Um
+day two, we will get a welcome from Martin Woodward, our VP of developer relations. We will
+also hear from um a recap and a readout of our presummit small group working group. Um we
+had educators at HQ um at GitHub here in San Francisco um sharing a little bit about um and
+sort of like doing a workshop with one of our software engineers about what the future of CS
+curriculum could look like in era of open of AI. So we will hear from them hear a little bit
+about what they built, what they learned, what they talked about. Um after that we will hear
+from our friends at Major League Hacking. um and they'll be doing a really lovely workshop
+that gives a nice broad overview high level of um using AI um for yourself in you know for
+personal or for for work but also kind of like how you can elevate your CS curriculum and
+your CS teaching with the use of co-pilot. Um we'll have a lunch break and then we'll dive a
+little bit deeper into some agentic systems and AI. Ari will come back and he'll tell us a
+little bit about GitHub credentials um and uh the new credential that he helped develop
+which is developing an AI agentic system. So he'll pull out some of the modules from that uh
+credential and and kind of like walk everyone through it and there'll be a workshop for that
+as well. We'll have again apply your learning at the end of the day with um some software
+engineers who can help answer some of those questions for um for those who wanted to dive a
+little bit bit deeper and some of the technical stuff that we get into for day two. And then
+for day three, of um who is going to be talking in just a minute, will be back to talk a
+little bit about um productwise how we are um moving classroom and transitioning it and what
+partners are supporting this transition. So we will get a product demo and a Q&A session
+from both Kodio and 50 Foundation um on Friday and then you'll again get a chance to apply
+your learning from what uh happened that day from those demos and folks will be around to
+help answer some of those classroom questions as well. A little bit of housekeeping. We have
+one virtual link to rule them all. So we will always be using the same link throughout the
+three days. Virtual rooms open every morning at 9:00 a.m. and sessions will start at 9:30.
+Um, verified teachers will gain co-pilot pro uh co-opilot pro plus. So, we're working on
+that today and that'll help you especially in day two um when you're kind of working through
+and like working with Ari and some of those AI agentic um workflows. And then please keep
+comments and troubleshooting questions um uh comments and troubleshooting questions. Then we
+have we'll have Q&A that will be available for each of like the sessions if you'd like to
+use that. Um but largely some of the stuff where it's like if you have questions about
+getting verified and things like that, that's all stuff we can help you with at those end of
+day sessions. So we'll be available for for folks to ask questions there um and to help
+troubleshoot with some of that stuff. Okie dokie. Um that is all from me. I'm going to now
+head it over to who's going to kind of level set us a little bit more on why we're here
+today um and to further welcome you before we hear from PJ for our main sessions of the day.
+Thanks everyone and welcome again.
+
+I turn audio on.
+
+You're going to turn your speaker off.
+
+Yeah. Perfect. All right. Can you all hear me? Okay, thumbs up or yes. Okay, thank you. Hi,
+I'm Up Kadri and I lead GitHub education and I am so excited for this week. It's uh I'm
+super energized. Um before I dive into my talking points, I see a few questions in the chat.
+Um somebody specifically asked about certifications. Um we do offer student vouchers for um
+GitHub and Copilot certifications. There's a limited number we can give out and that's
+actually managed um from the student developer pack um usually as first come first serve and
+there's usually an aotment per quarter. Um we also do offer certifications as incentives for
+students and you can hear through our newsletter about those incentives. Uh the second
+question was about transcriptions and translations. So teams does have the ability to enable
+translation um of transcriptions. So, if you go to the more option at the top of the team's
+box, uh the window that you're in, uh under the transcription section, like if you click on
+record and transcribe um and show transcript under there, you should be able to um translate
+uh into the language of your choice. There's a language language settings button next uh in
+the top right. Um uh and and if you can't figure it out, happy to try to troubleshoot in the
+chat uh as we go. All right, and thanks PJ for the screenshots. So um thank you all again
+for for being here. Very excited to have everyone here. I think the foundation of GitHub
+education is the students and educators who empower students to build and I am just blown
+away what by what the next generation is building and it is um like my life's work and
+passion to help students figure out their developer journey and help them find their path
+especially now in this um AI world where things are just changing at uh ever um you know
+ever accelerating pace. Um, we're hosting this summit based on feedback we've heard from
+educators from feedback in conferences and feedback from sessions, just one-on-one
+conversations we've had with you, uh, at events around the world and how critical it is to
+support educators on this on this AI journey that we are all on together. And as Morgan
+said, we hope this inaugural summit is just the beginning of many more to come. And it's one
+of the ways that we want to show up for teachers uh to help you um have the resources and
+tools you need uh to be successful in the classroom and outside the classroom. Uh and so
+yesterday we hosted a a working group session of educators from the US and Canada uh you
+know where uh it was like a group of about 15 people coming together to meet with our
+engineers and learn from peers beginning designing tools um for the AI area era to use in
+the classroom. And tomorrow, Corey, Leo, and Jeff are going to share a few outcomes from or
+key takeaways from that those sessions and hopefully give you additional tools to use. So,
+very excited for tomorrow and how they see CS curriculum transforming. Now, you've heard
+Morgan like kind of review the agenda for the next few days. And our hope and expectation is
+that you learn, experiment, share, and come away with new tools and skills you can apply to
+your career and your classroom. You'll get to experience GitHub 101 and 102. Learn about
+custom skills. Everybody's talking about skills in MCP these days. Uh day two will go into
+agentic workflows. And day three is the classroom uh uh suns setting and transition to the
+new workflows um through the new tooling provided by Kodio and 50 Foundation. So again,
+welcome. Excited to see you here today. I'm going to turn it over to PJ um to take it from
+here. Is that right, Morgan? Yeah. Okay. So, I'm going to turn it over to PJ. Um, and he's
+going to get us kicked off. Thank you all.
+
+Let me get my microphone turned on. That's an important part of people being able to hear
+you. Hello everyone. Thank you for being here. We've got people from Argentina, from India,
+I've seen Bangladesh, I've seen Long Island, all kinds of amazing, unique places. Uh, so
+just so everyone knows about the recording, we are recording all of this. Um, and we will
+make sure to make it available um, later on. Um, for some reason I'm looking at my camera
+and it feels like extra blurry right now or it looks not as good. So, I apologize about my
+quality. Um, but the quality of the presentation should be awesome. Anyway, so what I'm
+going to do is I'm going to Yeah, hit me
+
+one second. Um, I see that uh, uh, I'm sorry if I say your name wrong, Filon, I see you have
+a question. Um just want to see if you have an opportunity to want to make sure you have an
+opportunity to ask it
+
+his hands ra or their hands raised. Um
+
+unit test. Let me
+
+Okay, there's two questions actually. So there's one from Aldren in the Q&A section. Will
+the agenda cover um generating unit test with GitHub? That's one question.
+
+Mhm.
+
+And although that's not for this session, we're not going to be uh covering unit tests right
+now. No,
+
+I think that can be part of tomorrow's session, especially during the hands-on like open
+hours. I can and that I think that's a very valid use case if that's not covered in um one
+of Ari or Swift's sessions, but I think that's something we can cover tomorrow. Aldrin, uh I
+think for uh sorry, I don't know if I can get Freyan off of mute, so I'm going to No, we
+can't. That's a chat.
+
+Okay. So, if you do have a question, you can either put it in the meeting chat or there's an
+open Q&A section and we'll be actively monitoring that. So, you can see Aldren's question in
+there. If you have a question um just throw up a question in the Q&A and I will um Morgan
+and I or PJ will pause the speaker to make sure that question is covered um as long as we
+have sufficient time to cover it. So, uh let me see. Uh, who had their hand up? I'm sorry.
+Trying to figure this out now. Uh, for
+
+I believe. Yeah.
+
+Yes. If you have a question, is is it possible for you to ask in the in the Q&A box? Okay.
+
+I'll look I'll I'll look out for your question there.
+
+All right, PJ, back to you.
+
+Oh, it says, "What?" Oh, sorry. One more question. I can answer I can answer Luna. That's
+okay. I'm good. Uh, yeah,
+
+we have you.
+
+Go ahead, PJ. Sorry.
+
+Perfect. Yeah, session recordings are going to be shared with everybody. Um, I'm going to be
+doing my best to keep track of the uh the chat as well. Uh, there's currently oh, how many?
+Like a hundred some odd folks here. Uh, so it could be hard for me to like keep track of the
+chat and present, but I'm going to do my bestest. Uh, but this first part um is going to be
+um a GitHub 101. So, I've seen in the chat a bunch of y'all uh several of you have been
+like, I've been using GitHub since 2012. I've been using GitHub for years and that's super
+awesome. Um, this GitHub 101 is very much to make sure we're all like on the same level of
+the basics of Git and GitHub. It's going to involve a uh repository tour. It's going to
+involve talking about conceptually what Git is and how GitHub fits into the world of Git.
+So, some of you might feel like you have a handle on some of this, but I have designed it in
+such a way that I hope I'm also going to fill in some possible gaps and knowledge that
+people naturally get from, you know, learning. So, first off, uh this is GitHub 101 for
+educators. I am PJ Mets and you know, why should you care about PJ Mets? So, I'm a developer
+advocate on the education team here at GitHub. Um I've been here about uh two years now. Um,
+and I'm a former high school educator. I taught high school English for 11 years. I briefly
+went over to South Korea to do some English as a second language chat, uh, English as a
+second language teaching as well. Um, so I went from teaching, you know, 11th graders and
+12th graders, uh, The Great Gatsby, and now I'm teaching days of the week to little kids in
+South Korea. But in 2020, a friend of mine told me that they thought that I should consider
+tech, and I considered tech. And so I ended up getting a job at GitLab as an education
+evangelist on their education team. Then I was a community manager at Project Discovery and
+now I'm here at GitHub. So I'm really excited to talk to you all today to tell you that as a
+former educator, uh I I understand the sort of pressure that teachers have to keep up with
+technology. Even in an English classroom, we had to keep up with technology. And I
+understand that it can be really hard to to learn this stuff. But I'm excited that I have
+the opportunity now to share with other educators how to understand something complicated
+like git and github um and make it a little bit easier for you to understand. So the agenda
+for this particular session it's approximately 2 hours and what we're going to cover is this
+you know basic intro and the agenda that we're covering right now. Uh but next is we're
+going to start at the very top with what is version control in the first place. Um we're
+going to talk about what git is. We're going to talk about what GitHub is and we're going to
+do something that I think is very valuable for people who are just learning something new
+and that's a tour of a GitHub repository. I think one of the hardest parts about GitHub can
+be the UI when you first come into it. It can be a little disorienting. There's a lot of
+things you can do with GitHub. It's very powerful and it's very customizable and there's so
+much that's possible there, but when all you see are possibilities, it's hard to know what
+path to take. So, we'll do a a GitHub tour. I'll show you a repository. I'll walk you
+through that. We'll take a quick quick little break. I know that there's breaks built into
+this, but it says 10 minutes in here. We're only going to do like a quick 5minute thing.
+That's going to be time for really questions and stuff. Um, so if you have questions about
+the this section during that break, I'll answer questions about that section and then we'll
+move on to creating a profile readme. Uh, I can share the slides. They might not be as
+valuable as you think, but I can absolutely send along the slides as well um along with the
+recordings of everything. So after today, attendees will be able to create GitHub issues,
+create pull requests, create repositories, commits. They will have a profile readme. They
+will know how to create a new branch inside of GitHub. Um possibly a discussion. I might
+talk about discussions, not necessarily. Um, but they will know how to use the web editor to
+use GitHub web, which is just github.com. Um, and eventually you will have a little bit of
+basic copilot in in in your life as well. And you will be able to describe what version
+control is, what git is, what GitHub is, and what a git workflow is. And yes, these three
+things are different despite what you may be thinking right now. All right. I love when I'm
+talking to teachers and bringing up this quote um because I think it's a relevant quote. We
+are currently preparing students for jobs that don't yet exist using technologies that
+haven't been invented in order to solve problems we don't even know our problems yet. And I
+bet a lot of you see this quote and you think, "Yep, that sounds about right for right now.
+We have no idea what the future holds." Even eight months ago, uh the world felt very
+different as far as the the pace and speed at which agentic workflows and AI and these new
+technologies have been showing up. Uh but I do want to let you know that this quote is not
+actually a recent quote that this quote is from Richard Riley who's a former secretary of
+education in the United States and he said this in 2004. So teachers and educators have
+actually known for a long long time that the things we're doing in classrooms when we're
+talking about anything from prek all the way up through master's degrees and PhD programs,
+we are preparing students for a world that changes so quickly that we don't know the
+technologies they're going to have to use. We don't know the problems they're going to have
+to solve and we don't know what jobs they're going to have. The idea of an AI engineer did
+not exist what three years ago, right? So this is an old quote but it is still relevant now.
+But the the benefit of seeing that this quote is old in my mind is that we are not really in
+a new place as educators. We have always been in this place. Uh the speed of technology has
+been changing rapidly for many many years now. And so it's not this new place. We've known
+we can't rely on technology to sit still. We knew this time would come. So how do we adapt?
+We learn about that new tech. And we help our students learn to use the new tech correctly
+and with the right framework in order to understand it and use it right. Just using chat GPT
+to like cheat on assignments, not great. Using AI to help you understand a problem, to help
+you work through a problem, to continue learning, yeah, that's wonderful. So, let's get
+started. Let's start at the very top here. What is version control? Now, I know I'm talking
+to a bunch of teachers and educators. So, I think all of you know this. This file name of
+constantly passing files back and forth or saving a new version of a file is what happens
+when you don't have version control. Essentially, version control is a type of software that
+keeps track of changes made to a file that you have designated as needing to have its
+changes tracked. When you don't have version control and you feel like you have to save a
+new copy of a file every time you make a change to it because you don't want to lose the old
+information, right? Well, we got rid of that section, but what if we need it again? And so
+you end up with final edit v2 use this one repaired fix v4 with gfxv6 and then if you're
+lucky you end up with another one that says like don't use this one outdated and it's just
+the longest title of a document you've ever seen in your life. Version control solves this
+by tracking the changes in a file such that you don't have to have a million different
+versions of a file saved in a folder somewhere. So version control has been around for a
+very very long time. And those of you who have been in uh computer science and IT and
+technology education for a long enough time know that version control existed well before
+GitHub, well before git. We've had lots of different versions of version control. Uh but
+nowadays Git, especially for computer science, has kind of come out to be the one that
+almost everyone's using. So speaking of Git, what is Git? This is version control software
+that Lionus Torvalds built when he was working on the Linux kernel in 2005. Exactly. Yeah.
+SVN. Uh oh, there was another one I was talking with someone about yesterday. Another
+version control thing that they used to use. Um but Lionus Torvalds created Linux. Uh one of
+the most important people in modern computer science. uh the Linux operating system
+obviously having changed the world dramatically. Uh he was working on the Linux kernel. He
+wanted some uh git he wanted some version control and so he built his own version control to
+help him work on the Linux kernel. Yep. It was about he had problems with BitKeeper. He
+wanted version control for the whole open community. I love when I tell this story because
+like so many people are familiar with it. It's awesome. And if you're not familiar with it,
+it is helpful to know. So the way git works, it's software that you download, you control
+through the terminal, you use commands like git add, git enit, git commit. And so you're
+inside of your terminal giving commands to your computer. And what git is doing is tracking
+changes to files in specific locations. And that allows you as the user to keep track of who
+made the change to the code, when did it happen, and it makes it a little bit easier to
+collaborate on the code. One of the requirements is that you have to have some kind of
+remote server. And we're going to go over all of these terms, remote and stuff like that.
+And you do have to know the git commands, which there's several git commands that you would
+have to learn in order to use it. The way that git keeps track of these things is using
+something called commits which is a user controlled snapshot. Imagine just taking a picture
+of the code as it exists at a certain point in time. So git looks at the commit. It knows
+exactly how all the files in the what's called a repository look at the time of the commit.
+When you go to make changes, what git does is it looks at your last commit. It looks at your
+commit you're trying to make and it notes what has been deleted, what has been added and it
+tells you exactly what's been deleted, what's been added so that you can easily keep track
+of your projects. So in down here, this is kind of the workflow. A user makes changes to
+code being watched uh by Git, creates a commit that adds those changes to something called a
+branch and something called a repository. And once that happens, the code is ready to share
+with other people working on the project. Oh yeah, it's not just code. It can be any files.
+And in fact, in a repository, Git will keep track of all the files inside of that repository
+except the ones you tell it not to. For instance, if you've got some environmental variables
+in a file, you don't want those environment variables getting leaked out to the public cuz
+then someone's going to steal your AI key and you'll have a very bad time. So you tell Git,
+keep track of these files in this folder and it does. So, here's some vocab. The first one
+is a repository. And a repository can be either local, meaning on your specific machine,
+your laptop as it were, and remote, which is online on a server somewhere, but that all the
+people working on have some kind of access to. A repository stores files for a project and
+it stores all the necessary tracking of the changes made to that project. And you will hear
+us say things like a repo. Repo short for repository. So you'll have a local one that is
+literally just a folder on your computer where all the code lives. And that same folder,
+that same files, the contents of that all exists on a server as well. It is a distributed
+type of version control. We'll talk more about that in a second as well. In git, you use
+what are called branches. So a branch is like a special copy of the codebase as it exists.
+Like the codebase that is deployed, that makes the website work, that makes the app work,
+that makes whatever work. That codebase, you make a copy of that whole thing and you kind of
+move it to the side. The reason you do this, the reason you separate these branches is so
+you can make changes to the code without breaking the code. And we'll talk more about
+branches in a second as well. I'm going to go into more detail on all three of these things.
+The last vocab word for today is going to be a commit. A commit adds changes a developer
+made to a specific branch that the developer says, "Make the commit to this branch." And
+when they do that, everyone with access to the project can then see those changes and begin
+to iterate on top of it. So what Git helps with is a distributed team, right? People who are
+all over the world can now easily collaborate and work on a project together without having
+to be in the same room, without having to send each other files either through email or
+things like online like Dropbox or stuff like that or SharePoint sites or whatever. I still
+know a lot of students around the world that when they talk to me about GitHub, they're
+like, "Oh, it made my life so much easier. We were emailing each other for projects." And I
+was like, "In the year 2026, you are emailing code files to each other. Not necessary." And
+so a commit is a user uh a developer saying this code is good. I'm committing it to the
+branch and then everyone else has access to that commit. So let's talk more about these
+three things in a little bit more detail. So the first one is that git is distributed
+version control. So each developer has the entire codebase on their local repository on
+their local machine and there's a copy of the entire repository in the remote repository as
+well. Um this distributed idea is really powerful. It means if something goes wrong on like
+this person's machine, don't worry, these people all have the codebase, too. If something
+goes wrong here, everyone's got the codebase on their machine. And this distribution makes
+things a lot easier. Um, I always use an example. It's not necessarily git related, but I
+like talking about this example of why it's valuable to have multiple people have the copy.
+Uh, everyone here, uh, maybe everyone, uh, Toy Story 2 is a great movie. It's one of the the
+first movies I remember seeing and feeling like very emotionally connected to this story.
+But there's a great story about the development of the movie. When they were working on it,
+one of the assistant directors uh went on maternity leave and in order to keep working even
+though she was going on maternity leave, she got a copy of the movie onto a hard drive and
+brought it home with her. Well, turns out while she was on maternity leave, someone
+accidentally deleted the movie from where they were storing the whole finished movie. And
+the only reason they were able to salvage anything is because she happened to have that hard
+drive with the movie on it. So, they were able to pick up their work at almost the same
+place. So, distributed uh saving of files can be really helpful in a lot of situations. In
+this case with git, it's your website, it's your app, it's your code that runs all of that.
+Now, since it's distributed, this means imagine this computer right here. Let's say that's
+developer A. Developer A finishes their work, closes their laptop, goes and has dinner with
+their partner, and then I don't know, plays video games for 6 hours. When they come back in
+the morning, let's say developers B, C, and D have been working on the project the whole
+time. and making commits and adding changes and doing all of this new stuff to the project.
+This means to work on it. If there's changes to the project that these people have made,
+this developer when they start their day, they need to get those changes onto their local
+machine. And so, there's two terms you're going to need to know about how this works. The
+first one is you update your local machine with changes that your team made without you. And
+this is called a pull. So, I need everyone to imagine this. You're reaching out to the
+server and you're pulling changes down to your computer, right? All the other developers
+have made changes and pushed it to the remote repo here in the server and you're reaching
+out. You go and say, "Hey, bring me all those changes. I want to see what other people
+worked on." So, the first thing you do is you pull to your local machine. When you're done
+working, you've made your changes, you've got your commits, everything's looking great,
+you're excited about the code you did, the last thing you do is you push back up to the
+server the changes you made. So these two motions, the pull down to your computer changes
+that were made without you and the push up to the remote server for changes you made to
+share with others is a key part of the Git workflow process. When we're talking about
+branching, branching is a, like I said, it's a designated copy of the codebase and it's a
+place where you can make changes without disrupting what's called the main branch. The main
+branch, sometimes called the master branch, is the official current version of the software.
+This works by saying like this branch this is the code that gets deployed. This is the code
+that goes to Azure. This is the code that you know creates the website, creates the app,
+whatever it is. But if you make changes to this code and then deploy it, you have to be sure
+that the code works. You have to be sure that the code actually does what you expect it to
+do. And so to solve this, we have branches. So what a branch is is right here. You can see
+this yellow circle that's taking all the code that's in this master main branch right here.
+And you kind of just visualize it moving off to the side. When you're working in git, you
+can always say, I want to work in this branch. What branch are we working? Are we working in
+main? Are we working in the new feature branch? Are we working in patch 17 branch? You can
+name the branches wherever you want. There are conventions for it, but you can name the
+branches mostly whatever you want. Once it's over here and this branch is separated, you can
+delete files, you can add files, you can do whatever you want and it will not affect the
+master main branch. That main branch does not get changed until you do something called a
+merge. Merging code is where you take one branch and you move it over onto the main branch
+and you replace the main branch code with the changes you've made. So right here on this
+circle, this is where you're making changes. This is where you're adding files or deleting
+code or, you know, making something run a little bit faster or adding a new dependency or
+removing a dependency that you no longer need. whatever you're doing out here on this
+branch. Make changes, delete, whatever. Then you're testing that branch. You are checking to
+make sure that the code works the way you expect, that the website runs correctly. You run
+your unit tests on it. You double check that everything's working as expected. You make a
+uh, you know, an indevelopment preview of the website so you can click through and test
+everything. When you're sure that it's bug free and when you're sure that it's ready to go
+up here, this is where the merge happens and this is where the main branch now takes on all
+of the changes that you made here. This is a safe way to do this to make sure that no code
+that you don't want in your main branch that you don't want deployed to your website, to
+your app, it keeps that bad code out and you can make sure that what you're putting in is
+correct and works and isn't breaking. You can see there's a second branch up here that they
+called small feature. You can make several different branches all the time. You can make
+branches off of branches if you really want to. But the whole idea is you are trying to
+protect the main branch from getting buggy code in there from getting you know uh you know
+the malware in there all that kind of stuff that could happen. So you're making sure that
+the main branch stays perfect and clean and good. This branching is an important part of
+working with Git. We're going to be making branches today. You will all be familiar with it
+by the end of today. It's going to be awesome. Okay. Uh a commit uh I explained it as like a
+snapshot of your code. Essentially commits uh so oh sorry question. Yeah master branch will
+be overwritten by new feature. Yes that is essentially correct. Any changes you make in new
+feature when you actually merge it those changes are now live on ma on the main branch. So
+from here forward all the changes you made in this branch are now present. From here on the
+pink one for small feature, you make the branch here. You make your changes here. And then
+right here is where it finally goes into main. And from here forward, all the changes from
+small feature are now inside of that main branch. Mhm. Perfect. Okay. So, commits, this idea
+of taking pictures along the way. I always imagine it like working on a puzzle. Now, I'm
+very bad at puzzles, but my partner loves puzzles. Morgan, I see you in here. Do you need to
+uh do you need to say something? Okay, I'll keep going. So, um when you're working on a
+puzzle, you start with the edges first. Well, my partner loves puzzles, so I've learned how
+to do puzzles. Um but for me, I I do it sparingly. So, but when you're doing a puzzle, edges
+first, right? You find all the flat pieces, get them together, start seeing where they
+connect, and eventually you have like a frame of the whole puzzle. Once that's done, I
+usually say, "All right, I can't puzzle anymore. We've got the edges done. That's a great
+place to stop." What we do is we have like a big like plastic board and we've been doing the
+puzzle on that and we cover it with a uh um like a sheet and we just slide it under our
+sofa. That's like a commit in Git. This is finished. We know how it looks. Let's put it
+away. And when we're ready, we'll bring it back out and we'll start working on it again. As
+you go through the puzzle, you're working on it section by section. And eventually, you go,
+"Ah, let's stop here." That's a commit. All right. The commit is saying, "Let's stop here.
+This is how the code looks right now. This is how this file looks. This is how this file
+looks. These are the changes I made over here. I added this dependency. I added this. That's
+ready to go. I'm going to make a commit. And a commit goes to a specific branch that you've
+designated. So here inside of these branchings I was telling you, you would be adding
+commits all along this branch, several different commits to make sure that the code does
+exactly what you want. Yes. No, you cannot preserve puzzles if you have cats. That's true.
+So you are making commits the whole time. on this branch. Just adding your changes over and
+over and over. And when you're done and you think you've got all your commits ready, after
+that is when you merge it into the main branch. This idea of doing commits allows you to say
+this code works. This code is what I want it to do. And if you go and test it afterward and
+it doesn't work, you can still make changes. So the order of operations for doing git is
+usually you make a new branch upon which you will do all of your changes and work. never
+ever commit to main. You then create a commit based on the work you've done. So you write
+some code for a while. You and C-pilot are generating some great stuff. You're having co-
+pilot check your understanding of like this weird function. And when you're ready and you've
+got all your changes, you make the commit. And then you make your next commit. And then when
+you're working and working, you make as many commits as you need to to get the code working
+correctly. And then the last thing you do is you merge that branch with all its commits on
+it into main. And that merge happens as a commit on the main branch. So each time you get
+that puzzle to a state you're happy with and can put it away, that's a commit. And if you
+have cats, then that is I don't know, that's a chaotic little virus running around messing
+with your commits. Question in the chat. Do you have to kick get pull every time someone
+else makes a commit in order to get the changes that other people have made? You will have
+to pull to get them on your on your local machine. Yes, but it wouldn't be like, oh, you
+know, my friend Mark who's a developer, he made a commit and I have to get pull immediately.
+That's not really how it works. Generally speaking, you get pull uh at the beginning of your
+session uh to make sure any changes that other people made are reflected. Um but you always
+want to double check that what you're what you're pulling in and you want to double check
+that you've got everything up to date and correct. So when other people are making commits,
+yes, eventually you will have to make um you will have to do a uh a pull, but it's not a
+like hard requirement necessarily that you do it every time they do a commit, but eventually
+you will have to pull it in. Um after a small feature is merged, changes from new feature
+will no longer exist. Ah, this is a great question in the chat. Let me go back to that
+branch real quick. So let's say new feature is changing some files and small feature are
+changing the same files. That could be a problem. But if they're changing different files,
+this isn't necessarily going to replace what's here. Often times with the branches, you're
+working on a very specific thing. If you're on a team of developers, you are communicating
+with each other to make sure everyone knows exactly what they're working on. And if your
+work is going to interfere with someone else's work and touch the same file, you need to
+talk to each other to make sure you're sure what version is going where. And this can lead
+to something called a merge conflict, which we are talking about to uh later today in 102.
+But to answer the question very completely after small feature is merged changes from new
+feature no longer exist. Not necessarily. If they changed something that this had then yes
+but it's likely that these are working on different parts of the of the project. So it's
+more like it's in addition to what new feature changed. How's the pull and a fetch
+different? A pool actually makes the changes to the codebase and a fetch checks if there are
+changes. That has always been my understanding. But Ari, I can see you in here in the chat,
+which thank you Ari for being here. Um, if you can help a little more with the the sort of
+small details between pull and fetch in the chat, that'd be helpful. But I definitely, you
+know, uh, pull is like the changes are in my local, fetch is are there changes? Can you
+check if there's changes and let me know what I should do with it? Yeah, that's that's how
+I've always understood it. Uh, fetch downloads the changes but doesn't actually apply it.
+Yeah, there we go. See, I knew I knew the community would help me. I love that. I love it so
+much. All right, so that's commits. Um, the last thing to say about Git is that it is open-
+source software. And I hope many of you are familiar with open- source. Open- source
+software means you can download, change, modify, do whatever you want to the software that
+someone has provided as long as you follow the rules that the person who provides the
+software sets forth. So when Lionus Torvaltz created Git, he made it open- source. Many
+people around the world all work on Git. Um, open source projects are absolutely amazing.
+Um, and with open source projects, you can actually build on top of them. And so in the case
+of GitHub, Git is not owned by GitHub. In fact, we we we participate in uh uh um maintaining
+Git. We we help keep Git working as a software. Um in fact, there's a uh there's a
+conference each year for Git uh contributors and maintainers called Git Merge. And GitHub
+was the lucky host of Git Merge last year at GitHub HQ. So we are working with the git team
+and we have people on our team that do a lot of work with git but we it's not owned by
+GitHub. In fact our competitor GitLab also uses Git as their basis of uh version control. So
+we have built GitHub on top of Git and we maintain a close relationship with Git folks. So
+what is GitHub? I I've been talking for what, an hour now, 45 minutes, something. What
+actually is GitHub? All of this has been about Git. None of this has been about the company
+that I represent, but it's finally time to talk about GitHub. What is GitHub? GitHub
+originally is that remote repository up in the cloud, it is this server in the middle, that
+image that I showed you before. What GitHub is is this. We say, "Look, we will give you a
+place to store your code online and we're going to build a bunch of cool tools on top of it
+that will make collaborating on the code easier." And this is a very very awesome thing that
+GitHub is, but this is also only the first version of GitHub. Like I used to show this this
+picture all the time. Um, and I finally updated it to this because I thought it looked a
+little nicer, but like this is what GitHub was envisioned as when it was first created. Hey,
+we create the online repo and the users grant access to the online repo and work with each
+other. So when we're talking about this is what GitHub is at its core, but it is so much
+more than that now. Uh we have been building lots of tools on top of GitHub and there's so
+much that makes GitHub unique now. So for instance, we certainly have co-pilot and the
+multitude of places that you can find code pilot. You can find it in code completion in your
+idees. We have agent mode. We have things like spaces. You can regular chat with it. We've
+got the co-pilot CLI. We have the co-pilot app. You can tell this presentation doesn't even
+have all the all the co-pilot places that you can use it. We also have collaborative tools,
+things like a pull request, which we're going to talk about later, projects, issues,
+discussions, a merge cue, which is where someone can click to merge a pull request and it
+just stacks them up and slowly works through all the merges that need to happen. We have
+productivity for automation, our CI/CD, which is continuous integration, continuous
+deployment or development. Um, we have a tool called GitHub actions that allows you to
+automate things inside of your repository. Things like code spaces, which is a full IDE
+inside of your browser that you can use for development. We have npm for package management.
+We have GitHub mobile. We have security tools and we are scaling constantly. And it's not
+150 million developers. It's 180 million developers on our on our um platform. And of
+course, we have APIs, we have integrations, we play nice with everyone. We want developers
+to have an easier time building. And so all of our tools, all of our work is to make it
+easier to build something great with you and us together. So let's build. So this is what
+GitHub is now. It's a full platform with AI and collaborative modes and productivity tools
+and project management tools. It's a lot to know which is why we run these 101 sessions. So
+to get started, we are going to do a quick GitHub repository tour and I'm going to walk you
+through what a repository looks like. Now if you're interested in checking out this on your
+own machine down here, httpsgithub.com/bestteer, which is my teacher account, you're
+welcome. I'm very funny. /reoour. Um, and I'll go real quick and I'm just going to put that
+in the chat. I normally have that stuff saved to my clipboard, but I don't today. Best
+teacher slashreo tour. And that's going to take you to the repo tour. So, you can follow
+along with me on your screen or you can uh check it out on your own. But this is going to be
+the repo tour. Let me real quick switch to light mode. But I'm going to go ahead and get on
+my teacher account as well. Light mode can be a little bit easier to see for folks. I'm
+going to zoom in a bit as well. Um, at 100% on my screen, you can see there's a lot of blank
+space here, but let's zoom in to make it easier for you all to see. So, this is GitHub and
+this is specifically a repo, a repository. Up here on the top, you can always see this is
+the menu. So, you can see home, issues, pull requests, stuff like that. That'll always be
+there. Followed by our little logo. And then this is where you finally see where you are.
+Best teacher is the name of my account. Like I said, if I click my profile picture over
+here, you can see the account is best teacher. And then there's a slash here. And then repo
+tour. This is the name of this repository. Up here, you can see these tabs take you through
+different areas inside of the repository. this tab that says code, that's essentially your
+home base for a repository. What code is is this shows you the branches that you have. This
+shows you the files inside of here. And you can see the only file in this repository is
+actually a readme. And then down here is the rendered readme. This is all written in
+markdown. And then I've added a GIF because again, like I told you, I'm hilarious. And this
+is just a read me as a way of letting people know what's going on in a repository. Real
+quick, I will show y'all. Let me I think it's Mosilla. Yeah, this is the repository for
+Mosilla Firefox. Um, you know, everyone's favorite open source browser. And you can see that
+it's got a lot more stuff in here than my repository has. This is the code that makes
+Firefox work. And if we scroll past all those files, we see their readme. So you can see
+this is an example of like an open- source repository that's got a lot going on, right?
+Especially if you compare that to my repo. It's just the readme and then the rendered readme
+here. But I wanted to make sure I showed you what a uh uh a a big deal kind of repo looks
+like as well because this one just looks so tiny compared how many branches they have? 16
+branches. 7,000 tags. I have zero tags. Lot going on in that repo. So, like I said, this tab
+up here, the code tab, is kind of like home. This is where you naturally start out. The next
+tab here is issues. Issues are like tickets of work. Um, I feel like the term issue is a bit
+more ubiquitous than I realized. Uh, when I started at Git, I was like, "Yeah, we got
+issues." And no one else does, but a lot of people use issues. Uh, but inside here, you can
+say things you want to change. what you want to do. You create an issue and it says
+basically the work that you want to do. You can assign it to somebody. You can add labels so
+that it's easy to see uh what the particular work that's happening in that issue is. Um but
+we're going to talk more about issues and how to use them for project management um in the
+session later on today. But this is what an issue looks like. Over here is pull requests. A
+pull request is something that GitHub invented. And this is actually where GitHub starts to
+uh differ from git a lot. In git, when you're working in the terminal, it's all commands you
+have to type. It's you do get add, git commit, and then eventually you do like a get merge
+command, and that merges one branch into another. GitHub created this thing called a pull
+request. And the idea of a pull request is it is a place where you talk about the changes
+that are getting made and you discuss the changes that are getting made with a bunch of
+people. And you can see this is a closed pull request. This is a merged pull request. You
+all are going to be creating pull requests today when we do the profile readme activity. And
+so this is a way for people working on a project together to make sure that when you are
+moving one branch into another that those changes are good that they are not going to break
+anything and that everything looks the exact way you want in a nice clean UI that's much
+easier to navigate than doing it in a terminal. So the pull request is really one of the
+most important things that I personally I think it's the thing that really made GitHub start
+working really well. I have an agents tab because I have um I have a co-pilot subscription.
+You may or may not have that based on your co-pilot subscription. This is actions. Actions
+is the automation. I don't have any automations in this repository, but you can automate
+things like opening issues. You can automate things like um cron jobs you can have inside of
+actions. So every day something runs. You can automate updates. There's a lot you can do
+with actions. We won't be getting into actions uh today. Um, but actions is a great thing
+for you to to to work on learning and it's really important I think for modern developers to
+understand how automation works across a bunch of different platforms. Projects is a project
+management thing and we're going to be talking about that in the second session today. And
+then there's a wiki if you want a a deeper explanation of your repository. uh open source
+projects often have wiks as a way of being like these are our you know how you contribute
+and these are our expectations and these are our style guides and stuff like that and
+there's a security tab and then insights if you want to see how your repository is doing I
+got no insights there's nothing going on in this repo and then the settings things like who
+has access to the repository is it public or private public means anybody can see the
+repository in the whole world private means only select people can be uh can be can see it.
+Very important. You can have branch protection rules. You can have things like um
+environment keys and secrets and variables. You can manage your co-pilot that's tied to this
+specific repo. You can manage your branches all in your settings. But I'm going to head back
+to this code tab. And inside of here, there's a few more things I want to show you. So,
+first off, you can always tell if your repo is public or private because it says so right
+here. Private repos also usually get a little lock up here next to the repo name. So, you'll
+always know if you're in a public or private repo. Right here, this dropown shows you all
+the branches that you currently have available. And over here is another way to see your
+branches. This takes you to the actual branches page where you can delete a branch if you
+want. And in fact, look, this was updated last year. New feature. It's already been merged.
+You can tell because it's purple. Um, a unmerged pull request is green. I'm going to go
+ahead and just I'm going to get rid of that branch. We don't really need it anymore for our
+needs. I'm going to refresh my page. And now all we have is the main branch. Back to code
+over here. This green code button is super important and super useful. Right here, you can
+clone and work locally. So, this local tab, earlier I talked about the idea of like your
+local machine, your computer. Um, you can work locally with this by downloading it. You can
+do that either through an HTTPS request clone using the web URL. If you have an SSH key on
+your account, you can do it by that or you can use the GitHub CLI, which is different from
+the GitHub Copilot CLI. Or if you have GitHub Desktop, which is a app you can have on your
+computer that makes it easier to manage your local repositories and easier to do your Git
+workflow, that's available. or you can straight up download a zip of all the files. This is
+all in the local tab, a bunch of ways to get your work on your computer. And then here on
+the code spaces tab, this is a product we have called code spaces, which is a full IDE with
+a terminal and a full developer environment that you can run in your browser. It is super
+powerful. Uh it uses codespace uh minutes which is part of your GitHub plan. Um, and it's a
+super cool way to have like a full developer environment without having to worry about
+working local. Working local can be kind of complicated. Um, we're not going over local
+working for this because I'm I'm concerned with the Git workflow right now. Um, working
+locally can be a slightly different thing, but it's easier to learn how to work locally
+after you've learned the workflow and what I consider kind of a safe environment. Let me
+see. Did I cover everything? ah um with the files here inside of this you'll notice that
+it's clickable and when I click it it takes me to a preview of this but like I said this is
+written in markdown so this is what I actually wrote and then that gets rendered in the
+preview into these H1 headings we can do italics we can add GIFs and you can see here in the
+code the GIF is just exclamation point brackets image And then the URL of this gift from a
+show I really like called Arrested Development. But all of this renders into this markdown
+is one of the most important secondary skills for developers to learn. Um I'm so fortunate
+that when I started learning to code in 2020, uh my mentor and my friend said, "Hey, you
+need to learn Markdown, too." And I was like, "Why?" He was like, "Just trust me." And
+Markdown has been like my best friend. Um, I make a bunch of static sites and I use markdown
+for the static sites because markdown can also render into HTML, which is super cool. Um, in
+fact, the learn with PJ website I'm about to show you all markdown and a static site editor.
+So, anytime you want to click into a file, you can see a preview of it. If it renders, if
+it's just like JavaScript or something, it won't render a preview. Preview is is for um, uh,
+markdown. But when you click the code, you can see it here. There's like an editing button
+here if you want to edit it. Um, you can even like ask copilot about the file. You can add
+it to a co-pilot space or you can start a new agent session on it or you can just copy the
+raw file right here. And then right here, this tells you the most recent commit that
+happened to this file. Okay, going to go back to code. That is the repository tour. Let me
+get back to my PowerPoint real quick. And let me make sure I can still see Teams here. Good.
+Good. That's the repository tour. Um, hopefully you feel a little more familiar. I do feel
+that one of the hardest things about getting used to GitHub is you see this and you're like,
+where do where do I go? What do I do with this? This seems complicated. But hopefully this
+little tour made it a little bit easier for y'all. Okay, let's go. And uh let's take a that
+5 minuteish break. Um I want to answer some questions y'all have. Um I want to make sure
+that you are um getting what you need from this. So I'm going to stop sharing momentarily.
+Actually, I'll keep sharing in case I need to show some stuff off. But let's check in the uh
+Q&A and see if there's questions that need to be answered or anything like that. Um I seeker
+asked about following along, cloning, or forking the repo. No need to do any of that. Um,
+you don't have to clone or fork anything today. Um, you're just going to be following along
+with the instructions that I give you soon. Uh, someone asked about co-pilot and it was
+answered. Uh, difference between push and commit and I think that got answered as well. Love
+that. Y'all are so good. Oh, there's like nothing for me to answer. I'm loving it. Uh-huh.
+Uh-huh. Actions. Copy. PJ, there was a
+
+Go ahead.
+
+There was a followup, PJ, to the
+
+um sorry, there was a followup to the question about the difference between push and commit.
+The question is, what is the blame next to the code in preview?
+
+Ah, let me go to the blame real quick. Like this. Blame says who did it. So you can see who
+did it and what commit did the change. So you can see I did some yolo. I think I was
+committing directly to main and I shouldn't have been. You're not supposed to. But this is
+like, you know, it's my repo. I'm gonna do what I want. Uh but yeah, a blame tells you what
+the most recent who's the contributor and who did what and what did they change. So get
+blame is a way to see who made the change specifically.
+
+Checking that. Let me run to the chat real quick. Recordings. Find the recordings. We'll
+share. Oh, it makes so much sense now. Good. Good. Just a note. Taking a couple uh moments
+to ask questions. Awesome. Okay. Y'all are being so good about answering questions in the
+chat. Thank you. All right. Love it. Taught web technology hands-on live using co-pilot.
+Super cool. Yeah, if y'all are sharing stuff with each other. I know when I was a teacher, I
+used to share lesson plans and stuff all the time. Uh silly question. Where's the Q&A? Is it
+simply this chat window? If you look up at the top uh for the question of the Q&A, there
+should be a little icon that looks like two speech bubbles over each other and it should say
+Q&A under it. It should be right next to the chat, but it depends on how you're using um
+Teams. If it's in the browser, it might be a little bit different.
+
+There was a question about unit test. Uh PJ, I was uh I think I responded that I think this
+is a good exercise for tomorrow's co-pilot sessions. Would you agree with that? Um,
+
+yeah, unit test is going to be much more complicated. I'm trying to keep all of this like as
+lowlevel as possible to make sure we're all on the same page on these basics. Um, so unit
+test is going to be a little more complicated. That'd be something for a different session.
+
+And I did see something about um, actions. I'm not really going over actions in 102 because
+that's even a little more advanced. Um, I'll be totally honest with actions. I tend to use a
+lot of C-pilot and trust Copilot a lot on writing my actions. Um, but I very I use actions
+for very specific kind of like program manager stuff. I don't I haven't had as much
+experience doing developer stuff with actions. So, we're not actually going to be doing
+actions later today, but there's a lot of great places where you can continue to learn about
+actions and I'll make sure I get those resources out to y'all as well. Thanks for
+clarifying. I think we can also in during the open hours like if you have questions about
+unit test and actions, I think there'll be folks um to help. We'll have engineers,
+especially tomorrow, we're gonna have engineers on hand to to support you as you work
+through specific like your use cases. I'll update the answer to those questions based on
+what PJ just said though.
+
+Yeah. And I saw a question of are all the men using commands needed for K to 12. Just a
+quick note that uh I know it means like you know primary and secondary education, but you
+have to be 13 to be on GitHub. So kindergarteners should not be on GitHub. Don't let them do
+it. um but uh plans to simplify the interface. We keep it like this because GitHub is a tool
+built for developers and so we're not really creating like oh this is the education version
+it's like simpler. We are giving to to you asis and I think there's a lot of value in that.
+Um, one of the things that's hard about modern education is students often learn in an
+environment that is like designed for a student and then when they go to use a similar tool
+or a similar idea, it's in a completely different unfamiliar professional environment like
+literally the platform looks different and that can be really jarring. So when you're
+talking about computer science and when you're talking about GitHub, I think it's valuable
+to give the students real GitHub because the experience they get there automatically becomes
+the experience they'll use in a career or in contributing to open source, whatever they're
+going to be doing. That experience with the real thing is super valuable. Best indicator of
+success on a test, familiarity with the test. Same is true for platforms and the tools that
+students are going to be using and working on in their careers. Uh GitHub classroom, it does
+use GitHub. Yeah. Uh let me scroll up a bit. Skills actions. Thank you. And when using Git
+based on your comment is the assumption that two people don't work on the same code at the
+same time. Yeah. Um the idea is you should always be communicating with your fellow
+developers about what it is that you're working on. And that's where something like issues
+can be really valuable because you can say, you know, this needs to be fixed or we need to
+add this feature and you can assign it to somebody and it is that person's job to do it. And
+if you've got a team that's communicating well, you shouldn't be having the thing where two
+people are working on the same file. So, they shouldn't be working on the same code at the
+same time. That can lead to a merge conflict, which we're going to talk about later on
+today. Uh, GitHub classroom is day three for that question in the chat. Yes, thank you for
+uh for the attendee who said, "I want GitHub as is." Yeah, I want them to work with it as it
+is. We don't want to give them a watered down version because when they get the real
+version, it can be a little overwhelming. Uh, faculty be that's an answer. Lost my
+connection. We're just doing some uh for Sorry, I lost my connection for a few minutes. Uh,
+don't worry, we are catching up right now. We're just in kind of a quick question session.
+Uh not seeing the Q&A tab in chat. I'm so sorry about that. Um not sure why it's not showing
+up for you. Um I know when I'm looking at Teams and I'll show you my top bar, which will
+look a little different from your top bar. My Q&A is there on the leftish. Um day three was
+the answer. Very good. And let me see. not doing a group project but I have an assignment
+where the class is working on the same code as assignment I create a rule set and CI YAML
+that does not allow main merges then you can get branch. Yeah, perfect. That's great advice
+uh from um believe it's Cindy in the chat. Yeah, if you're not doing a group assignment but
+the class is working on the same code, you can create rules inside of here that uh don't
+allow merges to main and so it's not going to mess anything up but you can just look at the
+individual branches. It's a great way to use it. love way Q&A. Yeah, it's not under more.
+That's interesting. Yeah, I think if it's the browser version, it might be a little
+different. That's so odd. Record pop out people. I'm so sorry you can't see that that uh
+Q&A. Um this is our uh not our first time using Teams, but like this is uh we're using Teams
+in a way we're not really used to here. Um, you can always just throw your questions in the
+chat because we're watching both right now. Uh, difference between GitHub Copilot and
+Microsoft Copilot. Um, they are different products. GitHub Copilot is for GitHub. Microsoft
+Copilot is for Microsoft products. Microsoft does own GitHub. Uh, but these are are
+different things. Um, when you talk about GitHub copilot, you're talking about all the types
+of co-pilot you have inside of GitHub. Microsoft copilot is like PowerPoint, Excel, or
+standalone Microsoft Copilot like for the 365 project. Um, multiple branches, each branch
+for a different file. Likely not. Each branch is usually for a specific feature you want to
+add or something you want to do that's a specific kind of like unit of work. Um, if you're
+thinking in terms of like um a website, a branch could be we're adding a new page, but that
+page could have many different files that it needs to run. Um, we're adding a new feature to
+our mobile app. Um, that's going to be a branch. So, a branch is kind of like you're going
+to change something about the project itself, about the web page or the app, but it's not
+necessarily just for one file. It can be multiple files. Um, as many as you need. Okay,
+let's go ahead and get out of here. Um, what we're about to do is we're about to make a
+profile readme. And this is a profile made from Cadesha, who is an amazing developer
+advocate that we had. Um, she is unreal smart and I really look up to her. And this is what
+Cada's profile on GitHub looks like. In fact, if we go to Where did my arc go? Uh oh, sorry.
+I'm having some trouble. There we go. Okay. So, um this is back at GitHub and your profile
+readme is right. If you go and click your profile and go here to the profile button right
+here, it takes you to your profile readme. And this is my profile readme. Uh, and that's me
+when I wake up and look at my phone every morning. Um, but you can see that this is as a
+profile readme. It's not doing too much. Uh, this is what I use to kind of show people how
+to do a profile read me. Real quick, I'm going to switch to my work account and show you my
+work account profile readme, which is a little bit different and has a little more
+information, but I use the profile readme to teach the Git workflow. And so I'm constantly
+changing pictures in here and adding tables and all this stuff. But you know, why would we
+even have a profile read me? PJ, your profile reads are silly. You're correct. They are. So
+let me show you one from a student who has an amazing profile readme. This is Harshida.
+Harshida is a member of our student community called Campus Experts. And Harshida's profile
+readme, as you can see, acts kind of like an extra resume. Harshida gets to tell people what
+she's working on. She's a deval engineer at smallest AI. She is building with AI and she
+also speaks at conferences. She spoke at GitHub Universe last year. We were so excited to
+host her. She's spoken at Devrocon and all these amazing things. And down here she lists the
+languages that she's familiar with and her most used languages. She does a lot of I think uh
+video game stuff when she was uh in school. So it's a lot of C links out to work that she's
+done and connecting with her. So imagine a student who on their GitHub profile, which if
+you're looking to work as a developer, if you're looking to work building tech, GitHub is a
+thing that many applications are like, what's your GitHub? Depending on the job you're
+applying for. And so if they go to your GitHub profile and there's nothing there or if
+there's something like, you know, some nonsense there, it doesn't really help you. Like this
+is not going to help me get a job. But for Harshida, this is great. This is an awesome way
+to reinforce the way that you know what you're doing. And so when they go to your profile
+and they see this, they see someone who's experienced and knows how to use the tool. And so
+today, y'all are going to be building a profile readme. So what I have here, and let me copy
+this URL and send it along to y'all. This is learnwithpj.com. This is a static site that um
+I built along with Copilot. Um and it's a collection of activities that should help you
+learn how to use GitHub. And we're going to be focusing right here on creating a profile
+readme. So if you click that one or if you click this in the chat, these are instructions
+for our activity today on how to build a profile readme. Now, some of you might be like I
+was when I was in school. And when you see a list of instructions, you're like, "Bet, I'mma
+go do that now." And you, if you're that kind of person, you want you just want to go and
+build your profile read me. Go for it. All the instructions are right here. There's
+screenshots, all of that. If you're a little more nervous and you're not sure that you're
+ready to strike out on your own, that's fine. I'm going to walk you through this process
+step by step, but all of the instructions are here for you on the GitHub 101 activities and
+here creating a profile readme. So, I've already explained what a profile readme is. It's
+kind of an about me page. It's an extra CV or uh um resume. Um what we're going to do, the
+focus of this activity is not necessarily to give you all a profile readme. The reason we're
+doing this is to better learn how we work with GitHub. So if your profile read me ends up a
+little incomplete, if it ends up kind of being a little basic, if it ends up not really
+happening at all, that's totally fine because the focus of today is to learn how to use
+GitHub. And I just happen to use this as the vehicle through which we learn it. So let me
+split screen this. I don't I think the split screen should work fine. Um, let me switch to
+my teacher account real quick because that's the one I want to work on. And let me go to my
+profile read me real quick. So, in GitHub and um, y'all let me know, does this side by side
+work for y'all or is it a little too cluttered? And you can just throw a thumbs up. Yeah.
+Okay, I'm seeing a thumbs up. People are doing the thing. I love it. I love it. Okay. Um, so
+the instructions here, you log into GitHub, obviously in the top right corner, click your
+profile picture and select your repository. So top right picture is your profile. I really
+recommend if you've got the standard automatic profile, which is just some colored blocks in
+the circle. I always recommend making it a real picture of yourself. Uh, especially if you
+have a really cool picture of yourself, it's great. But I'm going to click that picture
+right here in the top right and I'm going to go down here to repositories. And when I click
+repositories, it's going to take me to a list of my repositories. Now, if you're looking at
+it full screen, it's going to look like this list of repositories, all the things you've
+got. I did at one point copy the Firefox uh repository. I think I was showing that like if
+you if you fork a public repo, you can just delete everything if you want to and it won't
+affect the repo. But inside of here, when you see your list of repositories, you're going to
+click that green new button that you can see. So, one more time, profile repositories, green
+new button. And silly question is not silly. 101 means very basic. It's like the first
+course you take is a 101 class. Um I know when I went to University of Florida we had,00
+level classes or a thousand level classes but the one means it's very basic. So we're
+getting together and being basic today. All right. After you click that green button which
+one more time profile repositories green new button it takes you to this page where it says
+create a new repository. Yeah. Go Gators baby. Um, right here is where you pick the owner.
+Best teacher is the owner. That's my profile right now. Um, you can see I also have a thing
+called PJ classroom activities. That's a different thing, but the owner should be your
+username. Okay. And over here under repository name, you can see you're going to type your
+GitHub username exactly as it appears. There's best teacher. And you can see I'm getting a
+warning because I already have a profile readme. You will not get this warning, but you will
+get this blue banner. This is how you know you've done it correctly. So, if you type
+something and you misspell best, that's available. I didn't get the blue banner, but when I
+type best teacher, my username, this blue banner shows up. So, make sure you're seeing that
+blue banner when you're typing this uh repository name cuz it needs to match your username
+perfectly. So, best teacher/b bestteer is a special repository that you can use to add a
+readme to your GitHub profile. Make sure it's public and initialize it with a readme to get
+started. So, we're going to scroll down here a little bit. You can enter a description if
+you want. When you're building actual projects, yes, you should have a description for your
+profile readme. You don't need anything. You can just put profile readme if you want or you
+can leave it blank. It's entirely up to you. Choose visibility. This must be public. And now
+very briefly uh before we move on with this activity, I want to talk about the idea about
+public versus private. Um there's an initial sort of like I've noticed this in people who
+who are doing this activity with me. Um people are like, well, why would I make it public?
+What if someone can get in there? No one's going to get in there. Uh it is your account. Uh
+no one can just add to your repo. Even if it's public, you you no one's going to get in
+there and like steal anything or do anything like that. So like a public repo just means
+people can see it. It doesn't mean everyone can like steal your information or make changes
+without your knowledge. Um I do believe that like public by default is usually the best.
+Only make something private if you really really really have to. And I tell this to students
+too. Building in public is super important to building your skills. If you're only building
+in private and no one can see what you're building, then no one is going to ask you to build
+for them. And so public building, even making mistakes in public, is it's just the way to
+go. When I was learning to code, I was doing it on Twitch, live streaming myself, absolutely
+struggling with C. But I did it publicly and what it does is it helps other people get
+excited about building and it helps me refine my skills that are necessary. You can't just
+do everything privately. You got to do it publicly sometimes. So a public repo is not an
+inherently bad thing. In fact, it can be really great and it can help you meet a lot of
+people as well. We do not need a template. We absolutely do need a readme. So I'm going to
+toggle that to on. If you initialize a repository and what happens down here is when I click
+create repository it initializes it. It creates the repo. If you do that without a readme,
+you have created an empty repository. And an empty repository is much harder to work with at
+the beginning. Um, and it's much more important to have at least something in there. I never
+ever ever create a new repository without a readme. I just automatically do it every single
+time. No reason not to because that empty repository, there's so many times I've been
+frustrated by an empty repository. Uh, git ignore is a type of file that tells git what
+files and what types of files not to include when you're making commits. We don't need to
+worry about that for this repository. That's much more advanced. And a license is what tells
+other people who come to your uh repo how they can use your code. No license means you can't
+do anything with it, but there's a bunch of licenses in here that explain how people can use
+your code. The most popular one is called the MIT license. MIT license is basically you can
+use it, give some credit, you know, you can do this, that, and the other stuff like that.
+But it's all based on these um this old free and open- source software and open source
+software um ideas from the 80s uh and '90s. But in this case, you do not need a license for
+your profile readme. You'll see since I have a co-pilot here, I have jump start your project
+co-pilot. You may or may not have that depending on your um subscription. Um and yeah, the
+start with a template might be there based on might or might not be there based on your
+subscription as well. Uh bene templates are okay then it's public. Yeah. Uh do not have
+start with a template. Yeah. In the future you would like it. Thank you. Yeah. Empty repos
+commits empty folder. Add readme is an initial commit with a file. It just makes things a
+lot easier. All right. Once you have the repository named after your username and you can
+definitely see this blue banner and you've got the readme on and you make sure that it's
+public, you come down here and you click create repository. Now, I can't create this
+repository because as I told you, I already have uh this repo. Uh but what I'm going to do
+is I'm going to tell all y'all click that and it will take you to the repository that you
+just created. So, what I'm going to do is I'm going to navigate myself over to my profile
+readme. But the rest of you, click that button uh that says create repository, and it will
+open up your profile readme repo. So, inside of here, you can see I did add a license a
+million years ago or four months ago. It feels like a million years ago. I have a read me
+and I have the uh JPEG of Yako from the Animaniacs looking sad that makes this. So, inside
+of here, you can see the photo, the readme, and this license. You will only have a readme
+inside of there. That's all you're going to have. And when you look at your readme, it's
+going to look very different from mine. It's going to say, "Hi, my name is soandso." And
+it's going to have a couple of like fake facts. Um, what you're going to do is you're going
+to be editing that uh in the next steps. Let me bring this over here again, right to the
+middle. Okay. So after we create the repository, the next step is to open the repository in
+the GitHub web editor. Now the web editor is a version of VS Code inside of your browser. Um
+it just doesn't have a terminal. So it's going to look exactly like VS Code, but there's no
+terminal inside of it. So you can't like run code, but it's perfect for making quick edits
+to files of especially for markdown. And so the way you get there is you take your pointer
+finger. Does everyone have their pointer finger ready? I just realized you can probably see
+my mustache tattoo on there. Pointer finger ready. And you're going to hit the period key on
+your keyboard and it will open up the web editor for you directly in that browser window.
+You're going to it's going to ask, hey, GitHub repositories wants to sign in. You click
+allow. It gives you your account up here. I'm going to click best teacher. And here is for
+those of you familiar VS code in my browser for that particular repo. I can see the license
+file. I can see the readme file and I can see the Yakosad file. There he is. Me every
+morning. All right. The readme here, as you can tell, is written in markdown. And it might
+pop up with your readme rendered. Step-by-step instructions are at learnwithpj.com/profile
+readme right there. So, we have pushed the period key. And one more time, I'm going to make
+sure you all know how that works. When you're inside of your repo, inside of your
+repository, and you hit the period key, it opens up the web editor. And the web editor, if
+the period key isn't working, I know some people have said before, it's like, oh, the period
+key isn't working. That isn't opening. If you go to your URL and just change.com, so
+github.com/bestteer/bestteer, that's the URL that takes you to your repo. If you change.com
+to.dev, that also opens up the web editor if for some reason the period button is not
+working. Sweet. Okay. Um, so you should see your readme file already there. You should see
+it in a preview already rendered. And when you click a file to the left, that's what opens
+up a tab for that file over here. There's a note here about comments. In markdown, comments
+start with this series of keys. And when you comment something, it marks it as not
+available, but then outside of it, it will work. So now this is me. I've commented out on
+line five, I added that starting comment, which is bracket exclamation point dash. And then
+at the end of line nine, I did dash dash end bracket. And that means this is all a comment.
+Yep. Yep. If you got the message that says it wants to sign in, click allow. And then
+there'll be a drop down where you select your name again. And that's GitHub signing you in
+to the uh web editor experience to make sure it connects with the repository. Okay. What
+you're going to need to do in order for this to show and render correctly is to um remove
+those comments. So I'm going to show you what that looks like. So, you were looking at
+likely a tab that showed your rendered readme. If you're not looking at that anymore and
+you're just looking at a file that has a markdown in it, over here to the right, let me zoom
+in just a little more. Over here to the right, you'll see this with the magnifying glass.
+That's how you can see a preview of your markdown right here. And this stays live. So, as I
+edit and delete stuff, it moves changes it over here. Remember earlier we did that comment?
+When I get rid of the comment, all of that renders right here. So, you're going to want to
+delete those comments that you have inside of there. Okay, let me that takes us all the way
+through step five here. Um, that little render button will show you the rendered version to
+the right. And when your profile readme is live, anything not in comments will show up on
+your profile readme. Okay, let me clean up a little real quick. I'm going to get rid of that
+preview. Uh, we're going to keep readme editing open. And now we are moving into actually
+what's called the GitHub workflow. So the GitHub workflow is make a new branch, make your
+edits, commit, push, and that's how it works. We are going to Is there a new icon for
+markdown dockets? All right. So, uh, bottom left of the editor, and I did all my screen caps
+in dark mode, so it's a little different, but bottom left, you can see here there's a little
+GitHub, and then there's a main. You can see that this is the main branch. Now, as I've been
+making changes, let's see if I can fix that. That should be good. Let me hold on real quick.
+Don't follow along. There we go. All right. So, down here where you see the main branch,
+you're going to click that and then you'll see create a new branch right here. So, when you
+click main on the bottom, it brings up a drop-own menu from the top up here and you can see
+create new branch, create new branch from, and then you can see a couple of other branches
+here. I'm going to click create new branch and that's going to automatically make it from
+main which is the branch we're on right now. So I click create new branch and it asks for a
+new branch name. You can make it my first profile edit. You can make it profile editing if I
+can learn to spell former English teacher that can't type or spell profile editing. Anything
+you want to call it, but it should be a little bit descriptive. Let me see that screenshot.
+Uhhuh. Interesting. Thank you, Dan. I hadn't seen that one. Oo, open as preview. Very cool.
+Thank you. All right. So, I'm going to call this profile editing and I'm going to hit enter.
+And it will say, hey, created a new branch. Any uncommitted changes are applied to the new
+branch. Do you want to switch? And we click yes. Switch to new branch. All right. So,
+everything looks the same. And in fact, here's that preview that opens up automatically when
+you open uh the uh the read me shows up as a preview as rendered. I'm going to click that X
+real quick. And then this is the empty space here. But down here on the bottom, we can see
+the name of the new branch that we just created. And now real quick before we move on and I
+show you what you're going to be working on. Um, if I'm in profile editing and I just let's
+say I'm going to get rid of this whole thing. I'm going to get rid of the picture. Don't
+need that anymore. I'm just going to have hi there. It's me, teacher. Actually, it's me, PJ
+Mets, developer advocate. GitHub. This is my teacher account. I've made some changes to the
+profile editing branch. All right. If I switch over to main by clicking this and then
+clicking main right here, we will see that the readme has the old version. It's going to
+have the picture there. It's got all this stuff that I've added about social media and being
+all depressed and stuff. Haha. So, this is different. That's on main. But on this branch
+that we just made, profile editing, all of that stuff is deleted. So you can see how in
+making that branch off, what we do to one branch is not necessarily affecting the other
+branch until we merge it in. So now that you're on this new branch that you've created, this
+is where you're actually going to take some time to actually write on your profile read. Um,
+you can add some information about yourself, uh, where you go to school or teach or where
+you've gone to school, first piece of tech you owned. None of this is required. Uh, this is
+not for a grade, obviously, but I want you to try and add some information to the profile
+readme. Um, what you're going to need to know is how to use GitHub Markdown. And so, I have
+this link here for GitHub flavored markdown. I'm going to move out of that real quick. And
+this website will help you understand how to write in Markdown if you don't already know.
+And this is specifically for GitHub flavored markdown. So there's some things that GitHub
+does a little different with Markdown, but generally it's all the same. You can create
+headings. You can style text as bold or itallic. You can do subscripts and superscripts. You
+can quote text. You can quote code with the back ticks. Um, and then you can also have
+colors if you want. You can create links, you can create sections. You can see all of this
+as examples. So, what you're going to be doing is with the help of that website and these
+instructions, what you're going to do is you're going to fill out your profile read me. And
+I'm going to give y'all, let me see, what are we at right now? We're going till noon. Very
+well. I'm gonna give y'all like 25 minutes to work on this because I think that's an
+excellent amount of time to start messing with this. As you all know, as educators, the time
+when the learning actually happens is not the lecture. It's when the students start doing
+the work. And a lot of you are going to start encountering some questions and issues while
+you're working on this. But that's what the chat is for. That's what the uh uh the Q&A is
+for. And we'll be here to help you if you need it. But for the next 25 minutes or so, y'all
+are just going to be working on your profile readmes, adding information about yourself. If
+you want to do a picture, you can. There's how to do images. There's a little cheat sheet
+here on how to do uh images if you want to add images. Um or you can just steal it from me
+because I'll leave my main branch open here. And the way you do images is you just have the
+exclamation point and then the brackets, which is where you put the alt text, and then you
+link to if you've got an image that you want to upload, you just get the relative URL there
+and it will render for you. Um, or if you have a uh like an online URL like from Imager or
+something like that, you can do that as well. But everything you need is right here inside
+of this section on Learn with PJ. I'm going to turn you all loose. 25 minutes. will come
+back at just a little past 11:30 to wrap up GitHub

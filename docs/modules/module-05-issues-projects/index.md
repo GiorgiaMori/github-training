@@ -21,6 +21,7 @@ Next you will learn: How to use GitHub Copilot responsibly in bioinformatics wor
 - Labels encode type, priority, and domain.
 - Milestones group work by release or analysis phase.
 - Projects visualize status across multiple work items.
+- The transcript positioned issues and projects as the later activity after the merge conflict segment.
 
 ## Step-by-Step Workflow
 
@@ -30,6 +31,8 @@ Next you will learn: How to use GitHub Copilot responsibly in bioinformatics wor
 4. Create milestone `v0.1 pilot` and assign issues.
 5. Add issues to a Project board with columns: Todo, In Progress, Review, Done.
 6. Link a PR to close one issue automatically.
+
+The workshop transcript also emphasized that these tools are most useful when the team communicates well and uses them as part of a real workflow, not as an isolated checklist.
 
 ## Instructor Notes / Context
 

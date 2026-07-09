@@ -2,6 +2,8 @@
 
 Build practical collaboration skills for real research workflows: version control, pull requests, issue tracking, and responsible Copilot use.
 
+This curriculum is now aligned to the workshop transcripts in the repository, including the GitHub 101/102 sessions, merge conflict walkthroughs, and the Copilot workshop framing around learning by doing.
+
 !!! tip "Who this is for"
     This site is designed for mixed-background learners in biology, genomics, biomedical science, and bioinformatics.
 
